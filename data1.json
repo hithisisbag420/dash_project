@@ -1,0 +1,1330 @@
+{
+  "market_yearly_spend": [
+    {
+      "year": 2024,
+      "country": "NA",
+      "spend_usd_mn": 200.0,
+      "actual_or_forecast": "Actual"
+    },
+    {
+      "year": 2025,
+      "country": "NA",
+      "spend_usd_mn": 236.0,
+      "actual_or_forecast": "Actual"
+    },
+    {
+      "year": 2026,
+      "country": "NA",
+      "spend_usd_mn": 278.48,
+      "actual_or_forecast": "Forecast"
+    },
+    {
+      "year": 2027,
+      "country": "NA",
+      "spend_usd_mn": 328.61,
+      "actual_or_forecast": "Forecast"
+    },
+    {
+      "year": 2028,
+      "country": "NA",
+      "spend_usd_mn": 387.76,
+      "actual_or_forecast": "Forecast"
+    },
+    {
+      "year": 2029,
+      "country": "NA",
+      "spend_usd_mn": 457.55,
+      "actual_or_forecast": "Forecast"
+    }
+  ],
+  "dim_purchase_criteria": [
+    {
+      "criterion_id": 1,
+      "criterion_name": "Total Cost of Ownership"
+    },
+    {
+      "criterion_id": 2,
+      "criterion_name": "Charging Readiness"
+    },
+    {
+      "criterion_id": 3,
+      "criterion_name": "Safety"
+    },
+    {
+      "criterion_id": 4,
+      "criterion_name": "Brand Reliability"
+    },
+    {
+      "criterion_id": 5,
+      "criterion_name": "After-Sales Service"
+    }
+  ],
+  "dim_adoption_segment": [
+    {
+      "segment_id": 1,
+      "segment_name": "Innovators",
+      "order_index": 1
+    },
+    {
+      "segment_id": 2,
+      "segment_name": "Early Adopters",
+      "order_index": 2
+    },
+    {
+      "segment_id": 3,
+      "segment_name": "Early Majority",
+      "order_index": 3
+    },
+    {
+      "segment_id": 4,
+      "segment_name": "Late Majority",
+      "order_index": 4
+    },
+    {
+      "segment_id": 5,
+      "segment_name": "Laggards",
+      "order_index": 5
+    }
+  ],
+  "segment_criteria_weight": [
+    {
+      "segment_id": 1,
+      "criterion_id": 1,
+      "effective_year": 2024,
+      "weight": 0.08
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 2,
+      "effective_year": 2024,
+      "weight": 0.51
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 3,
+      "effective_year": 2024,
+      "weight": 0.22
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 4,
+      "effective_year": 2024,
+      "weight": 0.16
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 5,
+      "effective_year": 2024,
+      "weight": 0.03
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 1,
+      "effective_year": 2024,
+      "weight": 0.04
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 2,
+      "effective_year": 2024,
+      "weight": 0.01
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 3,
+      "effective_year": 2024,
+      "weight": 0.46
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 4,
+      "effective_year": 2024,
+      "weight": 0.21
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 5,
+      "effective_year": 2024,
+      "weight": 0.28
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 1,
+      "effective_year": 2024,
+      "weight": 0.0
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 2,
+      "effective_year": 2024,
+      "weight": 0.61
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 3,
+      "effective_year": 2024,
+      "weight": 0.31
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 4,
+      "effective_year": 2024,
+      "weight": 0.04
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 5,
+      "effective_year": 2024,
+      "weight": 0.03
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 1,
+      "effective_year": 2024,
+      "weight": 0.09
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 2,
+      "effective_year": 2024,
+      "weight": 0.16
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 3,
+      "effective_year": 2024,
+      "weight": 0.34
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 4,
+      "effective_year": 2024,
+      "weight": 0.25
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 5,
+      "effective_year": 2024,
+      "weight": 0.16
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 1,
+      "effective_year": 2024,
+      "weight": 0.38
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 2,
+      "effective_year": 2024,
+      "weight": 0.06
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 3,
+      "effective_year": 2024,
+      "weight": 0.14
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 4,
+      "effective_year": 2024,
+      "weight": 0.18
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 5,
+      "effective_year": 2024,
+      "weight": 0.24
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 1,
+      "effective_year": 2025,
+      "weight": 0.45
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 2,
+      "effective_year": 2025,
+      "weight": 0.06
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 3,
+      "effective_year": 2025,
+      "weight": 0.21
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 4,
+      "effective_year": 2025,
+      "weight": 0.26
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 5,
+      "effective_year": 2025,
+      "weight": 0.01
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 1,
+      "effective_year": 2025,
+      "weight": 0.12
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 2,
+      "effective_year": 2025,
+      "weight": 0.02
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 3,
+      "effective_year": 2025,
+      "weight": 0.01
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 4,
+      "effective_year": 2025,
+      "weight": 0.39
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 5,
+      "effective_year": 2025,
+      "weight": 0.45
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 1,
+      "effective_year": 2025,
+      "weight": 0.43
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 2,
+      "effective_year": 2025,
+      "weight": 0.09
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 3,
+      "effective_year": 2025,
+      "weight": 0.03
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 4,
+      "effective_year": 2025,
+      "weight": 0.3
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 5,
+      "effective_year": 2025,
+      "weight": 0.15
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 1,
+      "effective_year": 2025,
+      "weight": 0.04
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 2,
+      "effective_year": 2025,
+      "weight": 0.19
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 3,
+      "effective_year": 2025,
+      "weight": 0.01
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 4,
+      "effective_year": 2025,
+      "weight": 0.68
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 5,
+      "effective_year": 2025,
+      "weight": 0.08
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 1,
+      "effective_year": 2025,
+      "weight": 0.34
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 2,
+      "effective_year": 2025,
+      "weight": 0.12
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 3,
+      "effective_year": 2025,
+      "weight": 0.23
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 4,
+      "effective_year": 2025,
+      "weight": 0.25
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 5,
+      "effective_year": 2025,
+      "weight": 0.06
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 1,
+      "effective_year": 2026,
+      "weight": 0.32
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 2,
+      "effective_year": 2026,
+      "weight": 0.14
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 3,
+      "effective_year": 2026,
+      "weight": 0.26
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 4,
+      "effective_year": 2026,
+      "weight": 0.21
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 5,
+      "effective_year": 2026,
+      "weight": 0.08
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 1,
+      "effective_year": 2026,
+      "weight": 0.77
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 2,
+      "effective_year": 2026,
+      "weight": 0.03
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 3,
+      "effective_year": 2026,
+      "weight": 0.07
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 4,
+      "effective_year": 2026,
+      "weight": 0.01
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 5,
+      "effective_year": 2026,
+      "weight": 0.12
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 1,
+      "effective_year": 2026,
+      "weight": 0.15
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 2,
+      "effective_year": 2026,
+      "weight": 0.09
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 3,
+      "effective_year": 2026,
+      "weight": 0.53
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 4,
+      "effective_year": 2026,
+      "weight": 0.13
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 5,
+      "effective_year": 2026,
+      "weight": 0.1
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 1,
+      "effective_year": 2026,
+      "weight": 0.11
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 2,
+      "effective_year": 2026,
+      "weight": 0.02
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 3,
+      "effective_year": 2026,
+      "weight": 0.23
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 4,
+      "effective_year": 2026,
+      "weight": 0.01
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 5,
+      "effective_year": 2026,
+      "weight": 0.62
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 1,
+      "effective_year": 2026,
+      "weight": 0.32
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 2,
+      "effective_year": 2026,
+      "weight": 0.05
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 3,
+      "effective_year": 2026,
+      "weight": 0.0
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 4,
+      "effective_year": 2026,
+      "weight": 0.37
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 5,
+      "effective_year": 2026,
+      "weight": 0.27
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 1,
+      "effective_year": 2027,
+      "weight": 0.38
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 2,
+      "effective_year": 2027,
+      "weight": 0.43
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 3,
+      "effective_year": 2027,
+      "weight": 0.02
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 4,
+      "effective_year": 2027,
+      "weight": 0.13
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 5,
+      "effective_year": 2027,
+      "weight": 0.04
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 1,
+      "effective_year": 2027,
+      "weight": 0.52
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 2,
+      "effective_year": 2027,
+      "weight": 0.26
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 3,
+      "effective_year": 2027,
+      "weight": 0.11
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 4,
+      "effective_year": 2027,
+      "weight": 0.02
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 5,
+      "effective_year": 2027,
+      "weight": 0.1
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 1,
+      "effective_year": 2027,
+      "weight": 0.07
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 2,
+      "effective_year": 2027,
+      "weight": 0.24
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 3,
+      "effective_year": 2027,
+      "weight": 0.18
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 4,
+      "effective_year": 2027,
+      "weight": 0.39
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 5,
+      "effective_year": 2027,
+      "weight": 0.12
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 1,
+      "effective_year": 2027,
+      "weight": 0.02
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 2,
+      "effective_year": 2027,
+      "weight": 0.24
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 3,
+      "effective_year": 2027,
+      "weight": 0.28
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 4,
+      "effective_year": 2027,
+      "weight": 0.16
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 5,
+      "effective_year": 2027,
+      "weight": 0.29
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 1,
+      "effective_year": 2027,
+      "weight": 0.32
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 2,
+      "effective_year": 2027,
+      "weight": 0.35
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 3,
+      "effective_year": 2027,
+      "weight": 0.26
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 4,
+      "effective_year": 2027,
+      "weight": 0.01
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 5,
+      "effective_year": 2027,
+      "weight": 0.05
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 1,
+      "effective_year": 2028,
+      "weight": 0.01
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 2,
+      "effective_year": 2028,
+      "weight": 0.22
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 3,
+      "effective_year": 2028,
+      "weight": 0.08
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 4,
+      "effective_year": 2028,
+      "weight": 0.16
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 5,
+      "effective_year": 2028,
+      "weight": 0.53
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 1,
+      "effective_year": 2028,
+      "weight": 0.11
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 2,
+      "effective_year": 2028,
+      "weight": 0.21
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 3,
+      "effective_year": 2028,
+      "weight": 0.55
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 4,
+      "effective_year": 2028,
+      "weight": 0.1
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 5,
+      "effective_year": 2028,
+      "weight": 0.03
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 1,
+      "effective_year": 2028,
+      "weight": 0.06
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 2,
+      "effective_year": 2028,
+      "weight": 0.03
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 3,
+      "effective_year": 2028,
+      "weight": 0.46
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 4,
+      "effective_year": 2028,
+      "weight": 0.28
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 5,
+      "effective_year": 2028,
+      "weight": 0.17
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 1,
+      "effective_year": 2028,
+      "weight": 0.3
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 2,
+      "effective_year": 2028,
+      "weight": 0.24
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 3,
+      "effective_year": 2028,
+      "weight": 0.03
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 4,
+      "effective_year": 2028,
+      "weight": 0.32
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 5,
+      "effective_year": 2028,
+      "weight": 0.11
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 1,
+      "effective_year": 2028,
+      "weight": 0.35
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 2,
+      "effective_year": 2028,
+      "weight": 0.48
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 3,
+      "effective_year": 2028,
+      "weight": 0.08
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 4,
+      "effective_year": 2028,
+      "weight": 0.02
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 5,
+      "effective_year": 2028,
+      "weight": 0.06
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 1,
+      "effective_year": 2029,
+      "weight": 0.11
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 2,
+      "effective_year": 2029,
+      "weight": 0.34
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 3,
+      "effective_year": 2029,
+      "weight": 0.4
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 4,
+      "effective_year": 2029,
+      "weight": 0.0
+    },
+    {
+      "segment_id": 1,
+      "criterion_id": 5,
+      "effective_year": 2029,
+      "weight": 0.14
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 1,
+      "effective_year": 2029,
+      "weight": 0.13
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 2,
+      "effective_year": 2029,
+      "weight": 0.06
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 3,
+      "effective_year": 2029,
+      "weight": 0.03
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 4,
+      "effective_year": 2029,
+      "weight": 0.1
+    },
+    {
+      "segment_id": 2,
+      "criterion_id": 5,
+      "effective_year": 2029,
+      "weight": 0.68
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 1,
+      "effective_year": 2029,
+      "weight": 0.06
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 2,
+      "effective_year": 2029,
+      "weight": 0.12
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 3,
+      "effective_year": 2029,
+      "weight": 0.19
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 4,
+      "effective_year": 2029,
+      "weight": 0.07
+    },
+    {
+      "segment_id": 3,
+      "criterion_id": 5,
+      "effective_year": 2029,
+      "weight": 0.56
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 1,
+      "effective_year": 2029,
+      "weight": 0.66
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 2,
+      "effective_year": 2029,
+      "weight": 0.06
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 3,
+      "effective_year": 2029,
+      "weight": 0.14
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 4,
+      "effective_year": 2029,
+      "weight": 0.07
+    },
+    {
+      "segment_id": 4,
+      "criterion_id": 5,
+      "effective_year": 2029,
+      "weight": 0.07
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 1,
+      "effective_year": 2029,
+      "weight": 0.02
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 2,
+      "effective_year": 2029,
+      "weight": 0.46
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 3,
+      "effective_year": 2029,
+      "weight": 0.34
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 4,
+      "effective_year": 2029,
+      "weight": 0.03
+    },
+    {
+      "segment_id": 5,
+      "criterion_id": 5,
+      "effective_year": 2029,
+      "weight": 0.16
+    }
+  ],
+  "dim_price_sensitivity_driver": [
+    {
+      "driver_id": 1,
+      "driver_name": "Budget Constraints",
+      "directionality": "negative"
+    },
+    {
+      "driver_id": 2,
+      "driver_name": "Government Incentives",
+      "directionality": "positive"
+    },
+    {
+      "driver_id": 3,
+      "driver_name": "Differentiation Strategy",
+      "directionality": "positive"
+    }
+  ],
+  "price_sensitivity_impact": [
+    {
+      "year": 2024,
+      "country": "NA",
+      "driver_id": 1,
+      "impact_index": -0.68
+    },
+    {
+      "year": 2024,
+      "country": "NA",
+      "driver_id": 2,
+      "impact_index": 0.51
+    },
+    {
+      "year": 2024,
+      "country": "NA",
+      "driver_id": 3,
+      "impact_index": 0.64
+    },
+    {
+      "year": 2025,
+      "country": "NA",
+      "driver_id": 1,
+      "impact_index": -0.89
+    },
+    {
+      "year": 2025,
+      "country": "NA",
+      "driver_id": 2,
+      "impact_index": 0.87
+    },
+    {
+      "year": 2025,
+      "country": "NA",
+      "driver_id": 3,
+      "impact_index": 0.84
+    },
+    {
+      "year": 2026,
+      "country": "NA",
+      "driver_id": 1,
+      "impact_index": -0.55
+    },
+    {
+      "year": 2026,
+      "country": "NA",
+      "driver_id": 2,
+      "impact_index": 0.54
+    },
+    {
+      "year": 2026,
+      "country": "NA",
+      "driver_id": 3,
+      "impact_index": 0.71
+    },
+    {
+      "year": 2027,
+      "country": "NA",
+      "driver_id": 1,
+      "impact_index": -0.99
+    },
+    {
+      "year": 2027,
+      "country": "NA",
+      "driver_id": 2,
+      "impact_index": 0.61
+    },
+    {
+      "year": 2027,
+      "country": "NA",
+      "driver_id": 3,
+      "impact_index": 0.75
+    },
+    {
+      "year": 2028,
+      "country": "NA",
+      "driver_id": 1,
+      "impact_index": -0.99
+    },
+    {
+      "year": 2028,
+      "country": "NA",
+      "driver_id": 2,
+      "impact_index": 0.6
+    },
+    {
+      "year": 2028,
+      "country": "NA",
+      "driver_id": 3,
+      "impact_index": 0.82
+    },
+    {
+      "year": 2029,
+      "country": "NA",
+      "driver_id": 1,
+      "impact_index": -0.73
+    },
+    {
+      "year": 2029,
+      "country": "NA",
+      "driver_id": 2,
+      "impact_index": 0.61
+    },
+    {
+      "year": 2029,
+      "country": "NA",
+      "driver_id": 3,
+      "impact_index": 0.79
+    }
+  ],
+  "adoption_curve_share": [
+    {
+      "year": 2024,
+      "country": "NA",
+      "segment_id": 1,
+      "share_of_districts": 0.05,
+      "share_of_procurement_spend": 0.08
+    },
+    {
+      "year": 2024,
+      "country": "NA",
+      "segment_id": 2,
+      "share_of_districts": 0.15,
+      "share_of_procurement_spend": 0.2
+    },
+    {
+      "year": 2024,
+      "country": "NA",
+      "segment_id": 3,
+      "share_of_districts": 0.35,
+      "share_of_procurement_spend": 0.3
+    },
+    {
+      "year": 2024,
+      "country": "NA",
+      "segment_id": 4,
+      "share_of_districts": 0.3,
+      "share_of_procurement_spend": 0.28
+    },
+    {
+      "year": 2024,
+      "country": "NA",
+      "segment_id": 5,
+      "share_of_districts": 0.15,
+      "share_of_procurement_spend": 0.14
+    },
+    {
+      "year": 2025,
+      "country": "NA",
+      "segment_id": 1,
+      "share_of_districts": 0.05,
+      "share_of_procurement_spend": 0.08
+    },
+    {
+      "year": 2025,
+      "country": "NA",
+      "segment_id": 2,
+      "share_of_districts": 0.15,
+      "share_of_procurement_spend": 0.2
+    },
+    {
+      "year": 2025,
+      "country": "NA",
+      "segment_id": 3,
+      "share_of_districts": 0.35,
+      "share_of_procurement_spend": 0.3
+    },
+    {
+      "year": 2025,
+      "country": "NA",
+      "segment_id": 4,
+      "share_of_districts": 0.3,
+      "share_of_procurement_spend": 0.28
+    },
+    {
+      "year": 2025,
+      "country": "NA",
+      "segment_id": 5,
+      "share_of_districts": 0.15,
+      "share_of_procurement_spend": 0.14
+    },
+    {
+      "year": 2026,
+      "country": "NA",
+      "segment_id": 1,
+      "share_of_districts": 0.05,
+      "share_of_procurement_spend": 0.08
+    },
+    {
+      "year": 2026,
+      "country": "NA",
+      "segment_id": 2,
+      "share_of_districts": 0.15,
+      "share_of_procurement_spend": 0.2
+    },
+    {
+      "year": 2026,
+      "country": "NA",
+      "segment_id": 3,
+      "share_of_districts": 0.35,
+      "share_of_procurement_spend": 0.3
+    },
+    {
+      "year": 2026,
+      "country": "NA",
+      "segment_id": 4,
+      "share_of_districts": 0.3,
+      "share_of_procurement_spend": 0.28
+    },
+    {
+      "year": 2026,
+      "country": "NA",
+      "segment_id": 5,
+      "share_of_districts": 0.15,
+      "share_of_procurement_spend": 0.14
+    },
+    {
+      "year": 2027,
+      "country": "NA",
+      "segment_id": 1,
+      "share_of_districts": 0.05,
+      "share_of_procurement_spend": 0.08
+    },
+    {
+      "year": 2027,
+      "country": "NA",
+      "segment_id": 2,
+      "share_of_districts": 0.15,
+      "share_of_procurement_spend": 0.2
+    },
+    {
+      "year": 2027,
+      "country": "NA",
+      "segment_id": 3,
+      "share_of_districts": 0.35,
+      "share_of_procurement_spend": 0.3
+    },
+    {
+      "year": 2027,
+      "country": "NA",
+      "segment_id": 4,
+      "share_of_districts": 0.3,
+      "share_of_procurement_spend": 0.28
+    },
+    {
+      "year": 2027,
+      "country": "NA",
+      "segment_id": 5,
+      "share_of_districts": 0.15,
+      "share_of_procurement_spend": 0.14
+    },
+    {
+      "year": 2028,
+      "country": "NA",
+      "segment_id": 1,
+      "share_of_districts": 0.05,
+      "share_of_procurement_spend": 0.08
+    },
+    {
+      "year": 2028,
+      "country": "NA",
+      "segment_id": 2,
+      "share_of_districts": 0.15,
+      "share_of_procurement_spend": 0.2
+    },
+    {
+      "year": 2028,
+      "country": "NA",
+      "segment_id": 3,
+      "share_of_districts": 0.35,
+      "share_of_procurement_spend": 0.3
+    },
+    {
+      "year": 2028,
+      "country": "NA",
+      "segment_id": 4,
+      "share_of_districts": 0.3,
+      "share_of_procurement_spend": 0.28
+    },
+    {
+      "year": 2028,
+      "country": "NA",
+      "segment_id": 5,
+      "share_of_districts": 0.15,
+      "share_of_procurement_spend": 0.14
+    },
+    {
+      "year": 2029,
+      "country": "NA",
+      "segment_id": 1,
+      "share_of_districts": 0.05,
+      "share_of_procurement_spend": 0.08
+    },
+    {
+      "year": 2029,
+      "country": "NA",
+      "segment_id": 2,
+      "share_of_districts": 0.15,
+      "share_of_procurement_spend": 0.2
+    },
+    {
+      "year": 2029,
+      "country": "NA",
+      "segment_id": 3,
+      "share_of_districts": 0.35,
+      "share_of_procurement_spend": 0.3
+    },
+    {
+      "year": 2029,
+      "country": "NA",
+      "segment_id": 4,
+      "share_of_districts": 0.3,
+      "share_of_procurement_spend": 0.28
+    },
+    {
+      "year": 2029,
+      "country": "NA",
+      "segment_id": 5,
+      "share_of_districts": 0.15,
+      "share_of_procurement_spend": 0.14
+    }
+  ]
+}

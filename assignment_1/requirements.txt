@@ -1,0 +1,7 @@
+jsonlines
+pandas
+dash
+plotly
+kaleido
+faker
+scipy
